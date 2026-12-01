@@ -96,54 +96,76 @@ export default function Landing() {
 
       {/* How it Works */}
       <section className="py-24 bg-indigo-50 dark:bg-gray-800">
-        <div className="max-w-5xl mx-auto px-6">
+        <div className="max-w-6xl mx-auto px-6">
           <h2 className="text-3xl font-bold text-center mb-16 dark:text-white">
-            How SAIL Works
+            How SAIL 3.0 Works
           </h2>
 
-          <div className="grid md:grid-cols-4 gap-10 text-center">
+          <div className="grid md:grid-cols-2 lg:grid-cols-6 gap-6 text-center">
 
             {/* Step 1 */}
-            <div className="space-y-3">
+            <div className="space-y-3 lg:col-span-1">
               <div className="w-16 h-16 mx-auto bg-blue-600 rounded-full flex items-center justify-center text-white text-2xl">
                 1
               </div>
               <h4 className="font-semibold dark:text-white">Upload Project</h4>
               <p className="text-gray-600 dark:text-gray-300 text-sm">
-                ZIP or GitHub repo.
+                ZIP file or GitHub repo.
               </p>
             </div>
 
             {/* Step 2 */}
-            <div className="space-y-3">
-              <div className="w-16 h-16 mx-auto bg-blue-600 rounded-full flex items-center justify-center text-white text-2xl">
+            <div className="space-y-3 lg:col-span-1">
+              <div className="w-16 h-16 mx-auto bg-purple-600 rounded-full flex items-center justify-center text-white text-2xl">
                 2
               </div>
-              <h4 className="font-semibold dark:text-white">Analyze & Detect</h4>
+              <h4 className="font-semibold dark:text-white">Scan & Detect</h4>
               <p className="text-gray-600 dark:text-gray-300 text-sm">
-                Static / Spring Boot auto-detected.
+                6 frameworks: Static, Spring Boot (Maven/Gradle), Node.js, Python, Go.
               </p>
             </div>
 
             {/* Step 3 */}
-            <div className="space-y-3">
-              <div className="w-16 h-16 mx-auto bg-blue-600 rounded-full flex items-center justify-center text-white text-2xl">
+            <div className="space-y-3 lg:col-span-1">
+              <div className="w-16 h-16 mx-auto bg-green-600 rounded-full flex items-center justify-center text-white text-2xl">
                 3
               </div>
-              <h4 className="font-semibold dark:text-white">Serverless Deployment</h4>
+              <h4 className="font-semibold dark:text-white">Choose Architecture</h4>
               <p className="text-gray-600 dark:text-gray-300 text-sm">
-                Deploys via S3, CloudFront, Lambda.
+                Serverless (Lambda) or Containerized (ECS Fargate + ALB).
               </p>
             </div>
 
             {/* Step 4 */}
-            <div className="space-y-3">
-              <div className="w-16 h-16 mx-auto bg-blue-600 rounded-full flex items-center justify-center text-white text-2xl">
+            <div className="space-y-3 lg:col-span-1">
+              <div className="w-16 h-16 mx-auto bg-orange-600 rounded-full flex items-center justify-center text-white text-2xl">
                 4
               </div>
-              <h4 className="font-semibold dark:text-white">Get URL & Cost</h4>
+              <h4 className="font-semibold dark:text-white">Auto-Provision</h4>
               <p className="text-gray-600 dark:text-gray-300 text-sm">
-                Live URLs + analytics dashboard.
+                S3/CloudFront • Lambda/API Gateway • ECR/ECS/ALB/RDS.
+              </p>
+            </div>
+
+            {/* Step 5 */}
+            <div className="space-y-3 lg:col-span-1">
+              <div className="w-16 h-16 mx-auto bg-red-600 rounded-full flex items-center justify-center text-white text-2xl">
+                5
+              </div>
+              <h4 className="font-semibold dark:text-white">Deploy & Verify</h4>
+              <p className="text-gray-600 dark:text-gray-300 text-sm">
+                Health checks, STEADY_STATE wait, rollback ledger tracking.
+              </p>
+            </div>
+
+            {/* Step 6 */}
+            <div className="space-y-3 lg:col-span-1">
+              <div className="w-16 h-16 mx-auto bg-indigo-600 rounded-full flex items-center justify-center text-white text-2xl">
+                6
+              </div>
+              <h4 className="font-semibold dark:text-white">Live URLs + Cost</h4>
+              <p className="text-gray-600 dark:text-gray-300 text-sm">
+                Global CDN, Free Tier optimized, real-time analytics.
               </p>
             </div>
 
